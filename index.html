@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שאלון הדרכה לבוחני פטנטים</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="welcome-screen" class="card fade-in">
+            <h1>ברוכים הבאים למערך ההדרכה</h1>
+            <p>שאלון Onboarding לבוחני פטנטים חדשים. השאלון נועד לוודא הבנה בסיסית של עקרונות הדין והתהליך.</p>
+            <button id="start-btn" class="primary-btn">התחל שאלון</button>
+        </div>
+
+        <div id="quiz-container" class="card hidden">
+            <div class="progress-bar">
+                <div id="progress" class="progress-fill"></div>
+            </div>
+            <div id="question-count">שאלה <span id="current-q">1</span> מתוך 8</div>
+            <h2 id="question-text">שאלה תופיע כאן</h2>
+            <div id="options-container" class="options-grid">
+                <!-- אפשרויות ייווצרו דינמית -->
+            </div>
+            <div class="controls">
+                <button id="next-btn" class="secondary-btn hidden">השאלה הבאה</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="card hidden">
+            <h2>סיכום שאלון</h2>
+            <div class="score-circle">
+                <span id="final-score">0</span>%
+            </div>
+            <p id="score-message"></p>
+            <button id="restart-btn" class="primary-btn">נסה שוב</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
